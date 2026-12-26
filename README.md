@@ -1,5 +1,4 @@
-# Cybersecurity-Projects
-Progressive cybersecurity learning projects in Python
+
 # Cybersecurity-Projects
 
 Progressive cybersecurity learning projects in Python — built step by step,
