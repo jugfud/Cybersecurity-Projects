@@ -1,6 +1,4 @@
 
-# Cybersecurity-Projects
-
 Progressive cybersecurity learning projects in Python — built step by step,
 with understanding first, in an isolated lab environment.
 
